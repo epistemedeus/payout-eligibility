@@ -1,0 +1,33 @@
+{
+  "name": "payout-eligibility",
+  "version": "1.0.0",
+  "description": "Country \u00d7 platform payment availability dataset (Stripe, PayPal, Shopify Payments, TikTok Shop, Google Play, KDP, X payouts, Etsy, Mercury, Wise/Payoneer) for payment-blocked countries \u2014 primary-sourced, dated.",
+  "type": "module",
+  "main": "index.mjs",
+  "bin": {
+    "payout-eligibility": "bin/cli.mjs"
+  },
+  "files": [
+    "index.mjs",
+    "bin",
+    "data"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/epistemedeus/payout-eligibility"
+  },
+  "homepage": "https://ein.llc/tools/can-i-use",
+  "keywords": [
+    "stripe",
+    "paypal",
+    "payments",
+    "availability",
+    "countries",
+    "non-resident",
+    "llc",
+    "payoneer",
+    "wise",
+    "dataset"
+  ],
+  "license": "CC-BY-4.0"
+}
